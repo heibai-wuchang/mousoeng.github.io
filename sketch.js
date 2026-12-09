@@ -37,8 +37,7 @@ async function setup() {
 
   initHydra();
 
-  img = await loadImage("assets/logo.PNG");
-  img.resize(100, 100);
+  img = await loadImage("resized_IMG_0811.png");
   mover = new Mover();
 
   /*myFont = await loadFont(
