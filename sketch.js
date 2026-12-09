@@ -37,7 +37,7 @@ async function setup() {
 
   initHydra();
 
-  img = await loadImage("./assets/logo.PNG");
+  img = await loadImage("assets/logo.PNG");
   img.resize(100, 100);
   mover = new Mover();
 
