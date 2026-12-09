@@ -80,6 +80,8 @@ function draw() {
   // Clears the p5 canvas each frame so the Hydra background shows through
   clear();
 
+  console.log("Loaded logo size:", img.width, img.height);
+
   push();
   fill('#80ce6b'); // note: 360 in RGB clips to 255 in p5; use 255 for pure white
   textSize(16);
