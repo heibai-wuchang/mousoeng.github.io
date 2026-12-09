@@ -126,9 +126,11 @@ class Mover {
   }
 
   show() {
-    drawingContext.globalAlpha = 95 / 255;
-    strokeWeight(2);
-    image(img, this.position.x, this.position.y);
+    push();
+      drawingContext.globalAlpha = 95 / 255;
+      strokeWeight(2);
+      image(img, this.position.x, this.position.y);
+    pop();
   }
 
   checkEdges() {
