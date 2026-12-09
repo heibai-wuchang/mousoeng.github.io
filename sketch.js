@@ -41,10 +41,10 @@ async function setup() {
   img.resize(100, 100);
   mover = new Mover();
 
-  myFont = await loadFont(
+  /*myFont = await loadFont(
     "https://fonts.googleapis.com/css2?family=Audiowide&display=swap"
-  );
-  textFont(myFont);
+  );*/
+  textFont('Audiowide');
 
   let ins = createButton('instagram');
   ins.mousePressed(() => window.open('https://www.instagram.com/heibaiwuchang_hbwc/', '_blank'));
